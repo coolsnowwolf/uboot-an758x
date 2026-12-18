@@ -68,11 +68,11 @@ stock system. Back up the needed partitions, then upload `*-preloader.bin` or
    启动设备；BL2 请求 FIP 时按 `x`，通过 XMODEM 发送
    `*-bl31-u-boot.fip`，临时进入 U-Boot。
 
-With either method, connect Ethernet and open `http://192.168.0.1/` (the first
+With either method, connect Ethernet and open `http://192.168.1.1/` (the first
 boot may take about one minute). For the first installation, select
 **Rebuild UBI / 重建 UBI**, then write `*-bl31-u-boot.fip`, restore the board-data
 volumes, upload the sysupgrade image, and select **Boot system / 启动系统**.<br>
-通过以上任一方法进入 U-Boot 后，连接网线并打开 `http://192.168.0.1/`（首次启动
+通过以上任一方法进入 U-Boot 后，连接网线并打开 `http://192.168.1.1/`（首次启动
 可能需要约一分钟）。首次安装选择 **重建 UBI**，随后写入 `*-bl31-u-boot.fip`、
 恢复板级数据卷、上传 sysupgrade 镜像，最后选择 **启动系统**。
 

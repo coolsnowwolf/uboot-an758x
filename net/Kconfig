@@ -215,7 +215,7 @@ config USE_IPADDR
 config IPADDR
 	string "Value of the default 'ipaddr' value in the environment"
 	depends on USE_IPADDR
-	default "192.168.0.1" if AIROHA_HTTP_RECOVERY
+	default "192.168.1.1" if AIROHA_HTTP_RECOVERY
 
 config USE_NETMASK
 	bool "Set a default 'netmask' value in the environment"
@@ -238,7 +238,7 @@ config USE_SERVERIP
 config SERVERIP
 	string "Value of the default 'serverip' value in the environment"
 	depends on USE_SERVERIP
-	default "192.168.0.254" if AIROHA_HTTP_RECOVERY
+	default "192.168.1.254" if AIROHA_HTTP_RECOVERY
 
 config BOOTDEV_ETH
 	bool "Enable bootdev for ethernet"
