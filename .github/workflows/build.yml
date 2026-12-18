@@ -16,7 +16,9 @@ jobs:
       matrix:
         target:
           - an4475-g2
+          - hg5380a
           - hg5382a
+          - hg5580a
           - hg5585f-ct
           - hg5585f-cu
           - xg2010g
