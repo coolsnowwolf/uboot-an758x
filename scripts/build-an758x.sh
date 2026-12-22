@@ -127,10 +127,6 @@ hg5580a)
 	parallel_nand=0
 	;;
 hg5380a)
-	# HG5380A 与 HG5580A 同一颗 AN7583，defconfig 只有板名、prompt、
-	# DTS、以及 2.5G PHY 驱动不同：
-	#   HG5580A  YT8821   @MDIO 0x07
-	#   HG5380A  EN8811H  @MDIO 0x0f   -> CONFIG_PHY_AIROHA_EN8811
 	defconfig=an7583_fiberhome_hg5380a_defconfig
 	artifact_prefix=an7583-fiberhome-hg5380a
 	soc=AN7583
